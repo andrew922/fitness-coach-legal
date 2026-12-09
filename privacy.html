@@ -11,8 +11,8 @@
 <body>
 <main>
 <h1>Privacy Policy</h1>
-<p>Effective date: November 23, 2026</p>
-<p>This policy explains what {{APP_NAME}} (the app) does with your data. {{COMPANY_NAME}} ("we", "us") makes the app. Questions: <a href="mailto:{{CONTACT_EMAIL}}">{{CONTACT_EMAIL}}</a>.</p>
+<p>Effective date: December 1, 2026</p>
+<p>This policy explains what Sorvan (the app) does with your data. Andrew McArdle ("we", "us") makes the app. Questions: <a href="mailto:acmcardledev@gmail.com">acmcardledev@gmail.com</a>.</p>
 <h2>The short version</h2>
 <ul>
   <li>Your meals, photos, workouts, weight log and coach chat are stored on your iPhone, not on our server.</li>
@@ -31,10 +31,17 @@
 </ul>
 <h2>What we collect and why</h2>
 <h3>Your account (optional)</h3>
-<p>You can use the app without an account. Signing in with Apple is needed for AI features, feedback and referral codes. Our sign-in system (Supabase) stores the account ID Apple gives us and, if Apple includes it, the email address in Apple's sign-in token. That can be a private relay address if you chose Hide My Email. We use it only to run your account.</p>
+<p>You can use the app without an account. Signing in with Apple is needed for AI features, feedback, referral codes and friends. Our sign-in system (Supabase) stores the account ID Apple gives us and, if Apple includes it, the email address in Apple's sign-in token. That can be a private relay address if you chose Hide My Email. We use it only to run your account.</p>
 <h3>AI features (only with your consent)</h3>
-<p>When you ask for a meal estimate, the app sends the photo (made smaller), what you typed or said, your answers to follow-up questions and, if restaurant suggestions are on, the names of up to 3 nearby places. It never sends your location.</p>
+<p>When you ask for a meal estimate, the app sends the photo (made smaller), what you typed or said and your answers to follow-up questions. If you pick a place, its name is sent as if you had typed it. The app does not apply a place automatically, and it never sends your location.</p>
 <p>When you message the coach, the app sends your message, your recent AI chat messages (text only) and a short summary of your day (your targets, today's totals and recent workouts). The Coach tab shows exactly what is sent. It adds your 4-week weight trend only if "Include my weight trend in coaching" is on, and Apple Health totals only if "Include Health in coach" is on.</p>
+<p>If you saved coach notes, they go with each message, in your own words, so the coach can follow them. Delete a note in Settings › AI › What the coach remembers.</p>
+<p>If you set goals, each message also carries your weekly and 30-day goals: how many days you hit your protein target, how many workouts you did, and your targets for them. With "Include my weight trend in coaching" on, it also carries your goal weight, goal date and how your weight trend changed over those days. Your body-fat target percent is sent only if you set one and that switch is on. Change your goals in Settings › Targets › Your goal.</p>
+<p>If you tap "Ask Coach to explain" on Progress, or a suggested question at the start of an empty Coach chat, that message also carries your last 4 full weeks of numbers: for each week, your average calories and protein on the days you logged, how many days you logged and hit your protein target, how many workouts you did, and your targets. With "Include my weight trend in coaching" on, it also carries how your weight trend changed each week. The Coach tab shows these lines before you send.</p>
+<p>When the coach can make changes in the app for you (such as switching units, logging a meal or planning your week), each message also carries the current values of the settings it can change and this week's plan. The settings are your clock format, weight unit, appearance, coach check-ins in the app and how often they come, the plan reminder day, and your weekly aims for protein days and workouts. With "Include my weight trend in coaching" on, they also include your goal weight and weekly pace. Your body-fat target percent is included only if you set one and that switch is on. The week plan lists, for each day of this week, the names of the workouts planned and whether each is still planned, started, done or missed, and which meal slots (such as breakfast or lunch) have a meal planned. It never includes what the planned meals are. Nothing changes until you tap Accept on the coach's card.</p>
+<p>When the coach learns from your corrections, each message may also carry short notes worked out on your iPhone: that your corrections raise or lower AI meal estimates by about a percent, how many times you recently said no to one kind of coach suggestion, or that you usually log lunch or dinner a number of minutes after its planned time. These notes never include meal names.</p>
+<p>If you turn on "Weekly review by AI" under Settings › Notifications › Weekly check-in, the app sends one request a week without a tap: while the app is open on Sunday from 9 AM, or on Monday or Tuesday, if the week has something logged. It carries numbers for this week and last week: how many days you logged, how many meals, your average calories, protein, fat and carbs on the days you logged, how many workouts you finished and planned, and how many days you hit your protein target. It also carries your targets, your weekly aims if you set them, and how many check-ins you did and ideas you accepted or skipped in the last 4 weeks. With "Include my weight trend in coaching" on, it also carries how your weight trend changed each week. It never includes meal names, notes, photos or your chat. The switch is off unless you turn it on.</p>
+<p>If you ask the coach to swap or lighten a logged meal and the app can tell which one you mean, that message also includes that one meal's name, the day it was logged, the time of day if one was recorded, the portion if you didn't eat the whole item, the calories and grams as eaten, and its ingredients (each with amount, calories and grams). The same goes when you write "that" or "it" in a request to change a meal and the app works out, on your iPhone, which meal named earlier in the chat you mean.</p>
 <p>Our server passes this to Anthropic to make the reply, and doesn't store it. For each AI request our server keeps a usage record: your account ID, the time, the AI model, the step name, token counts, number of web searches, cost and status. We use these records to run the monthly AI limit and to watch costs.</p>
 <p>When an estimate looks up a restaurant's published nutrition, the restaurant and dish names and the nutrition notes found are saved in a shared lookup cache for 30 days, so the next lookup is faster. The cache does not include your account ID.</p>
 <h3>Usage statistics and crash reports (off unless you turn them on)</h3>
@@ -47,6 +54,10 @@
 <p>If you send feedback, we get your message, the app version and build, your device model and the app's last 20 log lines, with any content removed. Feedback is linked to your account.</p>
 <h3>Referral codes and access</h3>
 <p>If you apply a referral code, we store the code and when you used it with your account. We also store whether your account has access to AI features, for example tester access.</p>
+<h3>Friends, pacts and challenges (optional)</h3>
+<p>If you sign in and add a friend, or join a pact or a challenge, we store the friend connection, your invite codes, the display name you choose (not your email), and whether you logged or hit a challenge day — for example that you logged three meals or did a workout, not what you ate, your weight, or any photo. People in the pact or challenge see only what the invite said they would, such as whether you logged today. A Nod is a one-tap reaction with no message. Leaving, blocking or deleting your account removes this data.</p>
+<h3>Account backup of coach notes and goals (optional)</h3>
+<p>Your coach notes, your weekly goals (the days you hit your protein target and your workouts) and the list of changes the coach made, with the before and after values, are stored on your iPhone. When account backup (cloud profile) is on and you are signed in, they are also saved to your own account on our server (Supabase, US West), and merged back when you sign in, open the app or save a change on another iPhone that uses the same account. Our server's access rules let only your account read them. Signing out does not remove them. Delete account removes them. Delete all data clears the copy on your iPhone but does not remove the copy saved to your account, and if you sign in again with account backup on, it comes back. Signed out, or with account backup off, they stay on your iPhone only.</p>
 <h2>Who else gets data</h2>
 <ul>
   <li>Supabase hosts our server in the US (West). It only processes data for us.</li>
@@ -72,14 +83,17 @@
   <li>Usage statistics and crash reports: 90 days.</li>
   <li>Restaurant lookup cache: entries expire after 30 days.</li>
   <li>Your account, consent choices, referral and access records: until you delete your account.</li>
+  <li>Friend connections, invite codes, pact and challenge records, and Nods: until you leave, or until you delete your account.</li>
+  <li>Coach notes, weekly goals and the list of coach changes saved to your account: until you delete your account. A note you delete in the app is removed from your account at the next sync.</li>
   <li>Data on your iPhone: until you delete it or delete the app.</li>
 </ul>
 <h2>Your choices</h2>
 <ul>
   <li>AI consent: turn it off any time in Settings › AI. Manual, barcode and voice logging keep working.</li>
+  <li>Coach notes and goals: delete a note in Settings › AI › What the coach remembers. Change your goals in Settings › Targets › Your goal. If account backup is on, the copy saved to your account follows at the next sync.</li>
   <li>Usage statistics and crash reports: Settings › Privacy &amp; Data.</li>
   <li>Export: Settings › Privacy &amp; Data › Export makes CSV files of your meals, workouts and weight log (and, with "All", your privacy choices) on your iPhone and opens the share sheet. Nothing is uploaded.</li>
-  <li>Delete all data: Settings › Privacy &amp; Data removes everything the app stored on your iPhone, signs you out and asks our server to forget your usage-statistics IDs.</li>
+  <li>Delete all data: Settings › Privacy &amp; Data removes everything the app stored on your iPhone, including coach notes, goals and the list of coach changes, signs you out and asks our server to forget your usage-statistics IDs. It does not delete your account or anything saved to it, such as coach notes, goals and the list of coach changes when account backup is on.</li>
   <li>Delete account: Settings › Account › Delete account deletes your account and everything our server stored with it, stops the app's access to your Apple ID and removes the app's data from your iPhone.</li>
 </ul>
 <p>Depending on where you live, you may have the right to access, correct, delete or move your data, or to object to how we use it. Email us and we will reply within 30 days.</p>
@@ -90,7 +104,7 @@
 <h2>Changes</h2>
 <p>If we change this policy, we update the effective date above. If a change affects what leaves your iPhone, the app asks for your consent again.</p>
 <h2>Contact</h2>
-<p>{{COMPANY_NAME}} · <a href="mailto:{{CONTACT_EMAIL}}">{{CONTACT_EMAIL}}</a></p>
+<p>Andrew McArdle · <a href="mailto:acmcardledev@gmail.com">acmcardledev@gmail.com</a></p>
 <nav><a href="terms.html">Terms of Use</a> · <a href="support.html">Support</a></nav>
 </main>
 </body>
